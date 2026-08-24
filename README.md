@@ -1,3 +1,5 @@
+
+
 # [50 Shades of Go: Traps, Gotchas, and Common Mistakes for New Golang Devs](http://devs.cloudimmunity.com/gotchas-and-common-mistakes-in-go-golang/)
 
 ### Opening Brace Can't Be Placed on a Separate Line
@@ -150,7 +152,7 @@
 
 * code-1: [playground](https://play.golang.org/p/jKxrA7E7pYP), [file](files/sending-to-an-unbuffered-channel-returns-as-soon-as-the-target-receiver-is-ready-1.go)
 
-### Sending to an Closed Channel Causes a Panic
+### Sending to a Closed Channel Causes a Panic
 
 * code-1: [playground](https://play.golang.org/p/EVWZu4hc7ZA), [file](files/sending-to-an-closed-channel-causes-a-panic-1.go)
 * code-2: [playground](https://play.golang.org/p/o83tDyWG5eE), [file](files/sending-to-an-closed-channel-causes-a-panic-2.go)
